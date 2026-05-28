@@ -1,8 +1,6 @@
 {
-  "name": "PIPA Voice IA - Althea Educacional",
-  "description": "Sistema de avaliação de fluidez leitora com coleta de áudio e contagem de palavras por minuto em 3 etapas.",
-  "requestFramePermissions": [
-    "microphone"
-  ],
+  "name": "LIRA Voice AI",
+  "description": "Literacy Intervention & Reading Assessment using AI for bilingual schools and neurodivergent students.",
+  "requestFramePermissions": ["microphone"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

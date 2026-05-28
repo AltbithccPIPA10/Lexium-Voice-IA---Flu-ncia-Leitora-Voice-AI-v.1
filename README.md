@@ -6,7 +6,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/1292a241-8d67-4900-8a9c-2582a3cb8744
+View your app in AI Studio: https://ai.studio/apps/90c831fc-d8ad-4a59-904b-4dcfbb679276
 
 ## Run Locally
 
@@ -15,6 +15,7 @@ View your app in AI Studio: https://ai.studio/apps/1292a241-8d67-4900-8a9c-2582a
 
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+2. Copy `.env.example` to `.env` or `.env.local` and set your Gemini API key there.
+   - Use `GEMINI_API_KEY`, `lexiumbilingue`, or `LEXIUMBILINGUE`.
 3. Run the app:
    `npm run dev`
